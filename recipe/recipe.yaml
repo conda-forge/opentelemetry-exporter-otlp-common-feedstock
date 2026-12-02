@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.66b2
+  version: "0.66b3"
 
 package:
   name: opentelemetry-exporter-otlp-common
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-exporter-otlp-common/opentelemetry_exporter_otlp_common-${{ version }}.tar.gz
-  sha256: 06f5a9b88638e310efa1f1d206cdf6b75393e112aba4e174a963416192bd1028
+  sha256: c63d3f4a7721c7df7753437ff85d8ea17d30e3b3274e15292dee99caa70531b1
 
 build:
   number: 0
