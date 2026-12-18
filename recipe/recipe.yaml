@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - opentelemetry-sdk ~=1.46.1
+    - opentelemetry-sdk ~=1.46.2
 tests:
   - python:
       imports:
